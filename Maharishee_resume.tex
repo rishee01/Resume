@@ -1,0 +1,215 @@
+\documentclass[a4paper,10pt]{article}
+%-----------------------------------------------------------
+\usepackage[top=0.75in, bottom=0.75in, left=0.55in, right=0.85in]{geometry}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{palatino}
+\usepackage{booktabs}
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+\fontfamily{garamond}
+\selectfont
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=Black,
+    pdftitle={Resume},
+    pdfpagemode=FullScreen,
+    }
+    
+\urlstyle{same}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+
+\usepackage{color}
+\definecolor{mygrey}{gray}{0.75}
+\textheight=9.8in
+\raggedbottom
+
+\setlength{\tabcolsep}{0in}
+\newcommand{\isep}{-2 pt}
+\newcommand{\lsep}{-0.5cm}
+\newcommand{\psep}{-0.6cm}
+\renewcommand{\labelitemii}{$\circ$}
+
+\pagestyle{empty}
+%-----------------------------------------------------------
+%Custom commands
+\newcommand{\resitem}[1]{\item #1 \vspace{-2pt}}
+\newcommand{\resheading}[1]{{\small \colorbox{mygrey}{\begin{minipage}{0.975\textwidth}{\textbf{#1 \vphantom{p\^{E}}}}\end{minipage}}}}
+\newcommand{\ressubheading}[3]{
+\begin{tabular*}{6.62in}{l @{\extracolsep{\fill}} r}
+	\textsc{{\textbf{#1}}} & \textsc{\textit{[#2]}} \\
+\end{tabular*}\vspace{-8pt}}
+
+%-----------------------------------------------------------
+
+\begin{document}
+
+\hspace{0.5cm}\\[-1.8cm]
+
+\textbf{\href{https://rishee01.github.io/maharishee-portfolio/}{MAHARISHEE AMBATI \faExternalLink*}} \hfill {\bf \href{mailto:maharisheeambati@gmail.com}{maharisheeambati@gmail.com}}\\
+\indent {\bf Final Year Undergraduate}  \hfill {\bf +91-8019534663} \\
+\indent {\bf Mohan Babu University}  \hfill {\bf {\bf
+\href{https://www.linkedin.com/in/maharishee/}{LinkedIn \faExternalLink*}
+\hspace{0.6em}|\hspace{0.6em}
+\href{https://github.com/rishee01}{GitHub \faExternalLink*}
+} \\
+
+\vspace{-2mm}
+\resheading{\textbf{EDUCATION} }\\[\lsep]\\ \\
+%\begin{table}[ht!]
+%\begin{center}
+\indent \begin{tabular}{ p{2.5cm} @{\hskip 0.15in} p{6.2cm} @{\hskip 0.15in} p{4.7cm} @{\hskip 0.15in} p{2.5cm} }
+\toprule
+\textbf{Degree} & \textbf{Specialization} & \textbf{Institute} & \textbf{Year} \\
+\midrule
+B.Tech & \textit{Computer Science \& Engineering} & Mohan Babu University & 2023-Present \\
+Intermediate & \textit{Mathematics, Physics \& Chemistry} & Aditya Junior College & 2021-2023\\
+SSC & - & St. Ann's E.M. High School & 2021\\
+\bottomrule
+\end{tabular}
+
+%\end{center}
+%\end{table}
+\\ \\
+
+\vspace{1mm}
+
+\resheading{\textbf{EXPERIENCE} }
+
+\begin{itemize}
+
+\vspace{-0.5mm}
+\item {\bf Campus Mantri } \textit{[GeeksforGeeks]}
+\textit{\hfill 
+{Dec 2024 - Dec 2025}
+}
+\vspace{-1mm}
+
+\begin{itemize}
+
+\item \textbf{Conducted technical sessions, coding contests, and workshops} in collaboration with GeeksforGeeks, engaging \textbf{1000+ students} across departments
+
+\item \textbf{Acted as the primary liaison} between GeeksforGeeks and the campus community, promoting learning resources, internships, and \textbf{placement-oriented programs}
+
+\vspace{-1mm}
+
+\end{itemize}
+\end{itemize}
+
+\resheading{\textbf{PROJECTS} }
+
+\begin{itemize}
+
+ \vspace{-0.5mm}
+\item {\href{https://pg-plug-startup.vercel.app}{\bf PGPlug} \textit{[Full Stack] \faExternalLink*}
+\textit{\hfill 
+{}
+}
+
+\begin{itemize}
+
+\vspace{-2mm}
+\item Developed a \textbf{full-stack PG accommodation platform} using \textbf{React, Vite, Tailwind CSS, Supabase, and PostgreSQL} to streamline property discovery and booking workflows
+
+\item Implemented \textbf{secure authentication}, responsive dashboards, and \textbf{scalable data management} for users and property owners with \textbf{real-time backend integration}
+
+\item Architected a \textbf{modular, production-ready application} emphasizing clean code, reusable components, and a \textbf{seamless user experience} across desktop and mobile
+
+\vspace{-2mm}
+\end{itemize}
+\end{itemize}
+
+\begin{itemize}
+
+\item {\href{https://github.com/rishee01/gdg_wow_vizag_2026.git}{\bf Pulse Control} \textit{[Hackathon Winning Project] \faExternalLink*}
+\textit{\hfill 
+{July 2026}
+}
+
+\begin{itemize}
+
+\vspace{-1.5mm}
+
+\item Engineered an \textbf{AI-powered incident response dashboard} to correlate alerts, identify root causes, and accelerate production issue triage using deterministic workflows
+
+\item Integrated \textbf{LLM-driven analysis} with evidence aggregation to generate actionable remediation suggestions and reduce manual debugging effort
+
+\item Developed a \textbf{responsive, modular interface} with Next.js, React, and Tailwind CSS, emphasizing scalability, real-time visualization, and an intuitive user experience
+
+\vspace{-2mm}
+\end{itemize}
+\end{itemize}
+
+\begin{itemize}
+
+\item {\href{https://github.com/rishee01/Forest-Fire-Detection-using-CNN.git}{\bf Forest Fire Detection System} \textit{[TensorFlow, Keras, Python] \faExternalLink*}
+\textit{\hfill 
+{April - May 2025}
+}
+
+\begin{itemize}
+
+\vspace{-1.5mm}
+
+\item Built a \textbf{deep learning-based forest fire detection system} using \textbf{TensorFlow, Keras, and Python}, leveraging \textbf{CNNs} to classify wildfire images for \textbf{early disaster detection}
+\item Designed a complete \textbf{image classification workflow} with automated dataset acquisition, preprocessing, data augmentation, model training, and inference for \textbf{binary wildfire prediction}
+
+\vspace{-1mm}
+
+\end{itemize}
+\end{itemize}
+
+\resheading{\textbf{ACHIEVEMENTS} }
+	
+\begin{itemize}
+
+\vspace{-0.5mm}
+
+\item Secured \textbf{1st Place} at the \textbf{14-hour GDG WOW Vizag 2026 Hackathon} with \textbf{PulseControl}, an \textbf{AI-powered DevOps incident intelligence platform} built during the flagship Google Developer Groups event
+\vspace{-1.5mm}
+
+\item Appointed \textbf{Chairperson} of the Data Science \& Artificial Intelligence Technical Association at Mohan Babu University, leading \textbf{ 5 - workshops, 20 - Technical events, and 5 - industry collaborations}
+
+\vspace{-1.5mm}
+
+\item Secured \textbf{1st position} in the \textbf{24-Hour Great India Hackfest 2024}, organized by CSI Chapter, VIT-AP
+
+\vspace{-1.5mm}
+\end{itemize}
+
+\resheading{\textbf{TECHNICAL SKILLS} }
+\begin{itemize}
+\vspace{ 1mm}
+
+\item \textbf{Languages:} Java, JavaScript, TypeScript, SQL, Python, HTML/CSS
+\vspace{-1mm}
+\item \textbf {Backend \& Web Development: } React.js, Next.js, Node.js, REST APIs, Tailwind CSS
+
+\vspace{-1mm}
+
+\item \textbf {Cloud \& Databases:} AWS (EC2, S3, Lambda), GCP, Firebase, Supabase, Vercel
+\vspace{-1mm}
+
+\item \textbf{Developer Tools \& Infrastructure: } Git, GitHub, Docker, Postman, Linux
+\vspace{-1mm}
+
+\end{itemize}
+
+\resheading{\textbf{CERTIFICATIONS \hfill \faExternalLink*}}
+\begin{itemize}
+\vspace{ 1mm}
+
+\item    {\href{https://www.credly.com/badges/77e21976-b475-4df4-81e5-e5c69027e807/public_url}{\bf AWS Certified Solutions Architect (AWS)} , {\href{https://www.credly.com/badges/de706e4a-c36b-4c7d-bb52-89e88776eb28/public_url }{\bf AWS Certified Cloud Practitioner (AWS)}, {\href{https://www.credly.com/badges/0546e132-7075-4977-968d-8109b696b87e/linked_in_profile}{\bf Google Cloud Engineering (Google Cloud)}, {\href{https://www.credly.com/badges/f562c5b2-ce96-4aab-8aba-785a75ec17b7/linked_in_profile}{\bf GitHub Foundations (Github)}, {\href{https://www.credly.com/badges/66699f09-5ec0-4add-8d3f-67c3b7500639}{\bf Artificial Intelligence (IBM)},      {\href{https://matlabacademy.mathworks.com/progress/share/certificate.html?id=12b3a176-9cb7-4da7-bd43-ae33b65a8ffc&}{\bf MATLAB Certified (MathsWorks)}.
+
+\vspace{-1mm}
+
+
+\end{itemize}
+
+
+\end{document}
